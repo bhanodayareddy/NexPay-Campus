@@ -1,0 +1,6 @@
+frontend/
+  src/
+    assets/
+      np-logo.png
+    pages/
+    App.jsx
